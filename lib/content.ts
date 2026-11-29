@@ -7,16 +7,9 @@ export interface HeroContent {
   ctaLink: string;
 }
 
-export interface MissionPillar {
-  title: string;
-  description: string;
-}
-
 export interface MissionContent {
   title: string;
-  subtitle: string;
   description: string;
-  pillars: MissionPillar[];
 }
 
 export interface WorkProject {
@@ -91,26 +84,8 @@ export function getDefaultContent(): SiteContent {
     },
     mission: {
       title: "Our Mission",
-      subtitle: "Research, Advocacy, Education",
       description:
-        "Human Security Initiative (HUMSI) is a 501(c)(3) nonprofit organization that works for the safety and dignity of all people. Human security means freedom from fear, freedom from want and the freedom to live in dignity. HUMSI works for these freedoms for people who are often left unprotected, including migrants and asylum seekers, people detained or deported, and people forced from their homes by violence, persecution or disaster. We research and document the harm they face, in their own words wherever we can, and use that evidence in advocacy, legal work and education for protection and accountability.",
-      pillars: [
-        {
-          title: "Research",
-          description:
-            "Conducting field research and analysis on human rights and global justice issues, grounded in the firsthand experiences of affected people. Recent work includes studies of climate-related displacement, documentation of conditions along migration routes, and interviews with 84 people deported to southern Mexico, whose stories are published in the Human Impact Project.",
-        },
-        {
-          title: "Advocacy",
-          description:
-            "Through the Human Impact Project, we keep a public record of more than 7,000 reported incidents of harm from U.S. immigration enforcement, and we share that evidence with lawyers, advocates, journalists, policymakers and United Nations human rights experts to advance protections for vulnerable people.",
-        },
-        {
-          title: "Education",
-          description:
-            "Developing practice guides, trainings, and legal education for advocates, practitioners, and universities. HUMSI lectures on climate and migration at U.S. universities and leads a legal education partnership with the University of Rwanda.",
-        },
-      ],
+        "Human Security Initiative works for the safety and dignity of people who are often left unprotected, including migrants and asylum seekers, people detained or deported, and people forced from their homes by violence, persecution or disaster. We document the harm they face, in their own words wherever we can, and use that evidence in advocacy, legal work and education.",
     },
     work: {
       title: "Our Work",
