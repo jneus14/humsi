@@ -105,7 +105,7 @@ export function getDefaultContent(): SiteContent {
           id: "health",
           title: "Health Impacts of Detention & Deportation",
           description:
-            "HUMSI and the [HEAL Refugee Health & Asylum Collaborative](https://healasylum.org/) at Johns Hopkins University are leading a research project with Physicians for Human Rights and Las Americas Immigrant Advocacy Center on the health impacts of detention and deportation, including interviews in September 2026 with 84 people deported to southern Mexico. The report will be published in early 2027.",
+            "HUMSI, the [HEAL Refugee Health & Asylum Collaborative](https://healasylum.org/) at Johns Hopkins University, Physicians for Human Rights and Las Americas Immigrant Advocacy Center are partners in a research project on the health impacts of detention and deportation, including interviews in September 2026 with 84 people deported to southern Mexico. The report will be published in early 2027.",
           details: [],
           partners: [
             "HEAL Refugee Health & Asylum Collaborative, Johns Hopkins University",
