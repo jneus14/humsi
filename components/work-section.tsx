@@ -29,6 +29,25 @@ const projectImages: Record<string, { src: string; alt: string; position?: strin
   },
 }
 
+// A description may carry links written as [text](https://…).
+function withLinks(text: string) {
+  return text.split(/(\[[^\]]+\]\([^)]+\))/g).map((part, i) => {
+    const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
+    if (!m) return part
+    return (
+      <a
+        key={i}
+        href={m[2]}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="text-foreground underline decoration-foreground/30 underline-offset-2 hover:decoration-foreground"
+      >
+        {m[1]}
+      </a>
+    )
+  })
+}
+
 function FeaturedProject({ project }: { project: WorkProject }) {
   const image = projectImages[project.id] || { src: "/images/work-climate.jpg", alt: project.title }
 
@@ -49,7 +68,7 @@ function FeaturedProject({ project }: { project: WorkProject }) {
           {project.title}
         </h3>
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
-          {project.description}
+          {withLinks(project.description)}
         </p>
         <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-foreground/80">
           <span className="flex items-center gap-2">
@@ -116,7 +135,7 @@ function ProjectCard({ project }: { project: WorkProject }) {
         )}
         
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-          {project.description}
+          {withLinks(project.description)}
         </p>
 
         {/* External Link Button */}

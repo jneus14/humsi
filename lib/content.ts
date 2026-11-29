@@ -95,7 +95,7 @@ export function getDefaultContent(): SiteContent {
           id: "human-impact",
           title: "Human Impact Project",
           description:
-            "The Human Impact Project is a public record of what U.S. immigration enforcement has done to people. The database holds more than 7,000 reported incidents, including deaths in custody, arrests of U.S. citizens, raids on homes and workplaces, medical neglect in detention, and deportations to countries people had never lived in. Stories are drawn from news reporting, federal court records, government oversight reports, community accounts, family fundraisers and social media, and the database adds testimony from HUMSI's own interviews with people deported from the United States. A person reviews every story before it is published, and every source is archived so the record survives if the original reporting disappears. Its analysis pages show the practices that recur across stories, profile detention facilities, follow more than 1,200 habeas cases through the federal courts, and connect government actions and court rulings to the people they reached. The Human Impact Project is an affiliated project of CodeX, the Stanford Center for Legal Informatics.",
+            "The Human Impact Project is a public record of what U.S. immigration enforcement has done to people. The database holds more than 7,000 reported incidents, including deaths in custody, arrests of U.S. citizens, raids on homes and workplaces, medical neglect in detention, and deportations to countries people had never lived in. Stories are drawn from news reporting, federal court records, government oversight reports, community accounts, family fundraisers and social media, and the database adds testimony from HUMSI's own interviews with people deported from the United States. A person reviews every story before it is published, and every source is archived so the record survives if the original reporting disappears. Its analysis pages show the practices that recur across stories, profile detention facilities, follow more than 1,200 habeas cases through the federal courts, and connect government actions and court rulings to the people they reached. The Human Impact Project is an [affiliated project of CodeX](https://law.stanford.edu/codex-the-stanford-center-for-legal-informatics/projects/the-human-impact-project/), the Stanford Center for Legal Informatics.",
           details: [],
           partners: [],
           publications: [],
@@ -105,9 +105,10 @@ export function getDefaultContent(): SiteContent {
           id: "health",
           title: "Health Impacts of Detention & Deportation",
           description:
-            "HUMSI is leading a research project on the health impacts of detention and deportation with Physicians for Human Rights and Las Americas Immigrant Advocacy Center, including interviews in September 2026 with 84 people deported to southern Mexico. The report will be published in early 2027.",
+            "HUMSI and the [HEAL Refugee Health & Asylum Collaborative](https://healasylum.org/) at Johns Hopkins University are leading a research project with Physicians for Human Rights and Las Americas Immigrant Advocacy Center on the health impacts of detention and deportation, including interviews in September 2026 with 84 people deported to southern Mexico. The report will be published in early 2027.",
           details: [],
           partners: [
+            "HEAL Refugee Health & Asylum Collaborative, Johns Hopkins University",
             "Physicians for Human Rights",
             "Las Americas Immigrant Advocacy Center",
           ],
