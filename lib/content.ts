@@ -76,7 +76,7 @@ export function getDefaultContent(): SiteContent {
       tagline: "Human Security Initiative",
       title: "Safety and dignity for all",
       subtitle:
-        "HUMSI leads research, advocacy, and education to protect human rights and promote security for vulnerable people.",
+        "Human Security Initiative (HUMSI) leads research, advocacy, and education to protect human rights and promote security for vulnerable people.",
       highlight:
         "We're documenting more than 7,000 stories of people impacted by U.S. immigration enforcement.",
       ctaText: "Learn About Our Work",

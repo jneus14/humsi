@@ -14,7 +14,7 @@ const umamiWebsiteId = process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID || "4a231d16-49f
 
 export const metadata: Metadata = {
   title: 'Human Security Initiative',
-  description: 'HUMSI leads research, advocacy, and education promoting safety and dignity for all.',
+  description: 'Human Security Initiative (HUMSI) leads research, advocacy, and education promoting safety and dignity for all.',
   icons: {
     icon: [
       {
