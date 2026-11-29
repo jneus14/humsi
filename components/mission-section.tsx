@@ -11,9 +11,14 @@ export function MissionSection({ content }: MissionSectionProps) {
         <h2 className="text-3xl font-extrabold tracking-tight text-foreground md:text-4xl">
           {content.title}
         </h2>
-        <p className="mt-5 text-lg leading-relaxed text-muted-foreground md:text-xl">
-          {content.description}
-        </p>
+        {content.description.split("\n\n").map((paragraph) => (
+          <p
+            key={paragraph.slice(0, 40)}
+            className="mt-5 text-lg leading-relaxed text-muted-foreground md:text-xl"
+          >
+            {paragraph}
+          </p>
+        ))}
       </div>
     </section>
   )

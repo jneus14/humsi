@@ -85,7 +85,7 @@ export function getDefaultContent(): SiteContent {
     mission: {
       title: "Our Mission",
       description:
-        "Human Security Initiative works for the safety and dignity of people who are often left unprotected, including migrants and asylum seekers, people detained or deported, and people forced from their homes by violence, persecution or disaster. We document the harm they face, in their own words wherever we can, and use that evidence in advocacy, legal work and education.",
+        "Human security means freedom from fear, freedom from want and the freedom to live in dignity. Human Security Initiative works for these freedoms for people who are often left unprotected, including migrants and asylum seekers, people detained or deported, and people forced from their homes by violence, persecution or disaster.\n\nWe document the harm they face, in their own words wherever we can, and share that evidence with the lawyers, advocates, journalists and policymakers working to protect them. Through research, advocacy and education, we seek protection for people at risk and accountability for the harm done to them.",
     },
     work: {
       title: "Our Work",
