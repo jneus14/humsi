@@ -13,8 +13,13 @@ const nextConfig = {
   // humsi.org/cdadmin is the short address for the climate map's review queue
   // (Julia, Nov 19 2026). It sends the browser to /uscd/admin, which the
   // rules below pass to the map's own app; that app asks for the password.
+  // /mission was a full mission statement page until Nov 28 2026, when Julia
+  // took it down; the home page's mission section is the mission now.
   async redirects() {
-    return [{ source: "/cdadmin", destination: "/uscd/admin", permanent: false }]
+    return [
+      { source: "/cdadmin", destination: "/uscd/admin", permanent: false },
+      { source: "/mission", destination: "/#mission", permanent: true },
+    ]
   },
   // The site's own Railway address (….up.railway.app) shows the same pages as
   // humsi.org; search engines are told not to index that copy.
