@@ -77,8 +77,6 @@ export function getDefaultContent(): SiteContent {
       title: "Safety and dignity for all",
       subtitle:
         "Human Security Initiative (HUMSI) is a nonpartisan research, education, and humanitarian organization supporting the safety, health, and dignity of migrants and displaced people.",
-      highlight:
-        "We keep a public record of more than 7,000 reported incidents involving people in the U.S. immigration system.",
       ctaText: "Learn About Our Work",
       ctaLink: "#work",
     },
