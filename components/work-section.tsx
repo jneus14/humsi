@@ -24,7 +24,7 @@ const projectImages: Record<string, { src: string; alt: string; position?: strin
   },
   "human-impact": {
     src: "/images/human-impact-project.jpg",
-    alt: "People walking in line at a U.S.-Mexico border crossing, depicting immigration enforcement operations",
+    alt: "People walking in line at a U.S.-Mexico border crossing",
     position: "object-[center_35%]",
   },
 }
@@ -85,7 +85,7 @@ function FeaturedProject({ project }: { project: WorkProject }) {
           </span>
           <span className="flex items-center gap-2">
             <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-            Searchable by harm type, person impacted, and location
+            Searchable by incident type, person affected, and location
           </span>
         </div>
         {project.externalLink && (
