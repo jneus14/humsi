@@ -76,7 +76,7 @@ export function getDefaultContent(): SiteContent {
       tagline: "Human Security Initiative",
       title: "Safety and dignity for all",
       subtitle:
-        "Human Security Initiative (HUMSI) is a nonpartisan research, education and humanitarian organization supporting the safety, health and dignity of migrants and displaced people.",
+        "Human Security Initiative (HUMSI) is a nonpartisan research, education, and humanitarian organization supporting the safety, health, and dignity of migrants and displaced people.",
       highlight:
         "We keep a public record of more than 7,000 reported incidents involving people in the U.S. immigration system.",
       ctaText: "Learn About Our Work",
@@ -85,7 +85,7 @@ export function getDefaultContent(): SiteContent {
     mission: {
       title: "Our Mission",
       description:
-        "Human security means freedom from fear, freedom from want and the freedom to live in dignity. Human Security Initiative is a nonpartisan organization that supports these freedoms for migrants and asylum seekers, people who have been detained or deported, and people forced from their homes by violence, persecution or disaster.\n\nWe record people's experiences in their own words wherever we can and keep a public historical record drawn from news reporting, court records and government sources. We are also bringing direct humanitarian aid to people deported to southern Mexico. We share this research with lawyers, doctors, journalists, researchers and educators.",
+        "Human security means freedom from fear, freedom from want, and the freedom to live in dignity. Human Security Initiative is a nonpartisan organization that supports these freedoms for migrants and asylum seekers, people who have been detained or deported, and people forced from their homes by violence, persecution, or disaster.\n\nWe record people's experiences in their own words wherever we can and keep a public historical record drawn from news reporting, court records, and government sources. We also provide direct humanitarian aid to people who have been deported. We share this research with lawyers, doctors, journalists, researchers, and educators.",
     },
     work: {
       title: "Our Work",
@@ -95,7 +95,7 @@ export function getDefaultContent(): SiteContent {
           id: "human-impact",
           title: "Human Impact Project",
           description:
-            "The Human Impact Project is a public, nonpartisan historical record of reported incidents involving people in the U.S. immigration system. The database holds more than 7,000 reported incidents, including deaths in custody, arrests of U.S. citizens, arrests at homes and workplaces, medical care in detention, and deportations to third countries. Stories are drawn from news reporting, federal court records, government press releases and oversight reports, community accounts, family fundraisers and social media, and the database adds testimony from HUMSI's own interviews with people deported from the United States. A person reviews every story before it is published, and every source is archived so the record survives if the original reporting disappears. Its analysis pages show the practices that recur across stories, profile detention facilities, follow more than 1,200 habeas cases through the federal courts, and place each story alongside the government actions and court rulings that relate to it. The Human Impact Project is an [affiliated project of CodeX](https://law.stanford.edu/codex-the-stanford-center-for-legal-informatics/projects/the-human-impact-project/), the Stanford Center for Legal Informatics.",
+            "The Human Impact Project is a public, nonpartisan historical record of reported incidents involving people in the U.S. immigration system. The database holds more than 7,000 reported incidents, including deaths in custody, arrests of U.S. citizens, arrests at homes and workplaces, medical care in detention, and deportations to third countries. Stories are drawn from news reporting, federal court records, government press releases and oversight reports, community accounts, family fundraisers, and social media, and the database adds testimony from HUMSI's own interviews with people deported from the United States. A person reviews every story before it is published, and every source is archived so the record survives if the original reporting disappears. Its analysis pages show the practices that recur across stories, profile detention facilities, follow more than 1,200 habeas cases through the federal courts, and place each story alongside the government actions and court rulings that relate to it. The Human Impact Project is an [affiliated project of CodeX](https://law.stanford.edu/codex-the-stanford-center-for-legal-informatics/projects/the-human-impact-project/), the Stanford Center for Legal Informatics.",
           details: [],
           partners: [],
           publications: [],
@@ -105,7 +105,7 @@ export function getDefaultContent(): SiteContent {
           id: "health",
           title: "Health Impacts of Detention & Deportation",
           description:
-            "HUMSI, the [HEAL Refugee Health & Asylum Collaborative](https://healasylum.org/) at Johns Hopkins University, Physicians for Human Rights and Las Americas Immigrant Advocacy Center are partners in a research project on the health impacts of detention and deportation, including interviews in September 2026 with 84 people deported to southern Mexico. The report will be published in early 2027.",
+            "HUMSI, the [HEAL Refugee Health & Asylum Collaborative](https://healasylum.org/) at Johns Hopkins University, Physicians for Human Rights, and Las Americas Immigrant Advocacy Center are partners in a research project on the health impacts of detention and deportation, including interviews in September 2026 with 84 people deported to southern Mexico. The report will be published in early 2027.",
           details: [],
           partners: [
             "HEAL Refugee Health & Asylum Collaborative, Johns Hopkins University",
@@ -118,7 +118,7 @@ export function getDefaultContent(): SiteContent {
           id: "climate",
           title: "Climate, Environment & Displacement",
           description:
-            "HUMSI built the U.S. Climate-Related Displacement map, its newest project. Using the Human Impact Project's methods, it gathers reports of people in the United States forced from their homes by wildfires, hurricanes, floods and other climate-related disasters, and shows each story on a map by disaster and place, with its sources archived. HUMSI has also produced field research and legal resources on climate change, displacement and the protection of people forced to move.",
+            "HUMSI built the U.S. Climate-Related Displacement map, its newest project. Using the Human Impact Project's methods, it gathers reports of people in the United States forced from their homes by wildfires, hurricanes, floods, and other climate-related disasters, and shows each story on a map by disaster and place, with its sources archived. HUMSI has also produced field research and legal resources on climate change, displacement, and the protection of people forced to move.",
           details: [],
           partners: [
             "International Refugee Assistance Project (IRAP)",
@@ -147,7 +147,7 @@ export function getDefaultContent(): SiteContent {
           id: "mobility",
           title: "Cross-Border Mobility & Migration",
           description:
-            "HUMSI conducts research on the conditions displaced people face along migration routes in the Americas, including violence, environmental conditions and other dangers. HUMSI led field research and a joint report on conditions for people crossing the Darién Gap between Colombia and Panama.",
+            "HUMSI conducts research on the conditions displaced people face along migration routes in the Americas, including violence, environmental conditions, and other dangers. HUMSI led field research and a joint report on conditions for people crossing the Darién Gap between Colombia and Panama.",
           details: [],
           partners: [
             "Immigrant Defenders Advocacy Center",
