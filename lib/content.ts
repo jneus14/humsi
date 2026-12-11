@@ -215,6 +215,15 @@ export function getDefaultContent(): SiteContent {
           email: "ashwin@humsi.org",
         },
         {
+          name: "Emmanuele Allamani",
+          role: "Visual Media Lead",
+          initials: "EA",
+          photo: "/images/team/manni.jpg",
+          photoPosition: "object-center",
+          link: "https://allamani.net",
+          bio: "Emmanuele \"Manni\" Allamani is a documentary filmmaker and HUMSI's Visual Media Lead, bringing to film its work of recording people's experiences in their own words, beginning with people deported to southern Mexico. His films pull stories too often flattened into reductive subjects to the center of the frame, holding nuance and contradiction in a world that wants everything black and white. For over a decade he has filmed the Bay Area's underground, and he is co-directing Lovers Like Us, a feature on love stories told by trans women and their male partners in Oakland. In London he did migrant solidarity work, including legal support for communities facing immigration raids, alongside community organizing in Italy and the Bay Area. A UnionDocs, BAVC, and California Arts Council fellow, he studied anthropology at the London School of Economics and UAM Iztapalapa, and development economics in Florence. He works in English, Italian, and Spanish.",
+        },
+        {
           name: "Marlena Wisniak",
           role: "Board of Directors",
           initials: "MW",

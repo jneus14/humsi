@@ -1,7 +1,7 @@
 "use client"
 
 import { useState } from "react"
-import { FileText, Mail, X } from "lucide-react"
+import { FileText, Globe, Mail, X } from "lucide-react"
 import type { TeamContent, TeamMember } from "@/lib/content"
 import { boardCardTitles, listedBoardMembers } from "@/lib/board"
 import Link from "next/link"
@@ -97,7 +97,7 @@ function TeamCard({ member }: { member: TeamMember }) {
               {member.bio}
             </p>
 
-            {(member.email || member.publicationsLink) && (
+            {(member.email || member.link || member.publicationsLink) && (
               <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
                 {member.email && (
                   <a
@@ -106,6 +106,17 @@ function TeamCard({ member }: { member: TeamMember }) {
                   >
                     <Mail className="h-4 w-4" />
                     {member.email}
+                  </a>
+                )}
+                {member.link && (
+                  <a
+                    href={member.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-sm font-medium text-primary transition-colors hover:text-primary/80"
+                  >
+                    <Globe className="h-4 w-4" />
+                    {member.link.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}
                   </a>
                 )}
                 {member.publicationsLink && (
