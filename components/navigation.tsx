@@ -16,8 +16,10 @@ const navLinks = [
 export function Navigation() {
   const [mobileOpen, setMobileOpen] = useState(false)
 
+  // Plain text links and one solid button, as on hiproject.org since
+  // Dec 11 2026.
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-black border-b border-white/10">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-1.5">
         <Link href="/" className="flex items-center">
           <img
@@ -29,7 +31,7 @@ export function Navigation() {
         </Link>
 
         {/* Desktop Navigation */}
-        <ul className="hidden md:flex items-center gap-8">
+        <ul className="hidden md:flex items-center gap-6">
           {navLinks.map((link) => (
             <li key={link.href}>
               {link.external ? (
@@ -39,8 +41,8 @@ export function Navigation() {
                   rel="noopener noreferrer"
                   className={
                     link.highlight
-                      ? "rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
-                      : "text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+                      ? "rounded-sm bg-purple-800 px-3 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-purple-700"
+                      : "text-sm font-medium text-neutral-300 underline decoration-transparent underline-offset-4 transition-colors hover:text-white hover:decoration-white/60"
                   }
                 >
                   {link.label}
@@ -48,7 +50,7 @@ export function Navigation() {
               ) : (
                 <Link
                   href={link.href}
-                  className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+                  className="text-sm font-medium text-neutral-300 underline decoration-transparent underline-offset-4 transition-colors hover:text-white hover:decoration-white/60"
                 >
                   {link.label}
                 </Link>
@@ -60,7 +62,7 @@ export function Navigation() {
         {/* Mobile Toggle */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
-          className="md:hidden text-foreground"
+          className="md:hidden rounded-sm border border-white/40 p-1.5 text-neutral-100 transition-colors hover:bg-white/10"
           aria-label={mobileOpen ? "Close menu" : "Open menu"}
         >
           {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -69,8 +71,8 @@ export function Navigation() {
 
       {/* Mobile Menu */}
       {mobileOpen && (
-        <div className="md:hidden border-t border-border bg-background/95 backdrop-blur-md">
-          <ul className="flex flex-col px-6 py-4 gap-4">
+        <div className="md:hidden border-t border-white/10 bg-black">
+          <ul className="flex flex-col px-6 py-2">
             {navLinks.map((link) => (
               <li key={link.href}>
                 {link.external ? (
@@ -78,7 +80,11 @@ export function Navigation() {
                     href={link.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-base font-medium text-muted-foreground transition-colors hover:text-foreground"
+                    className={
+                      link.highlight
+                        ? "mt-3 mb-2 block rounded-sm bg-purple-800 px-3 py-2.5 text-center text-sm font-semibold text-white transition-colors hover:bg-purple-700"
+                        : "block border-b border-white/10 py-3 text-[15px] font-medium text-neutral-200 transition-colors hover:text-white"
+                    }
                     onClick={() => setMobileOpen(false)}
                   >
                     {link.label}
@@ -86,7 +92,7 @@ export function Navigation() {
                 ) : (
                   <Link
                     href={link.href}
-                    className="text-base font-medium text-muted-foreground transition-colors hover:text-foreground"
+                    className="block border-b border-white/10 py-3 text-[15px] font-medium text-neutral-200 transition-colors hover:text-white"
                     onClick={() => setMobileOpen(false)}
                   >
                     {link.label}

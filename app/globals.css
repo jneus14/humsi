@@ -11,25 +11,27 @@
   --card-foreground: #f5f3f1;
   --popover: #26221f;
   --popover-foreground: #f5f3f1;
-  --primary: #f0820f;
+  /* One accent, as on hiproject.org since Dec 11 2026: the purple of the
+     Donate button (Tailwind purple-800), close to the logo's lavender. */
+  --primary: #6b21a8;
   --primary-foreground: #ffffff;
   --secondary: #171412;
   --secondary-foreground: #e7e3df;
   --muted: #26221f;
   --muted-foreground: #a39d97;
-  --accent: #f0d9a4;
-  --accent-foreground: #26221f;
+  --accent: #d3cec9;
+  --accent-foreground: #0f0d0c;
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.577 0.245 27.325);
   --border: #332e2a;
   --input: #332e2a;
-  --ring: #f0820f;
+  --ring: #a39d97;
   --chart-1: oklch(0.35 0.08 160);
   --chart-2: oklch(0.60 0.15 50);
   --chart-3: oklch(0.398 0.07 227.392);
   --chart-4: oklch(0.828 0.189 84.429);
   --chart-5: oklch(0.769 0.188 70.08);
-  --radius: 0.5rem;
+  --radius: 0.25rem;
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
   --sidebar-primary: oklch(0.205 0 0);
@@ -42,7 +44,7 @@
 
 @theme inline {
   --font-sans: 'Inter', 'Inter Fallback';
-  --font-serif: 'Inter', 'Inter Fallback';
+  --font-serif: var(--font-newsreader), 'Georgia', 'Times New Roman', serif;
   --font-mono: 'Geist Mono', 'Geist Mono Fallback';
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -89,4 +91,17 @@
   body {
     @apply bg-background text-foreground;
   }
+}
+
+/* Headings in hiproject.org's masthead serif (Newsreader, loaded in
+   app/layout.tsx), matching its Dec 11-12 2026 redesign ("make it not look so
+   much like ai"). Unlayered, so it wins over Tailwind's utilities. */
+h1, h2, h3, h4,
+.masthead-font {
+  font-family: var(--font-newsreader), 'Georgia', 'Times New Roman', serif;
+}
+
+/* Small uppercase labels stay in the sans, as on hiproject.org. */
+:is(h1, h2, h3, h4):is(.uppercase, .text-xs) {
+  font-family: inherit;
 }

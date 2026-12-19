@@ -127,14 +127,14 @@ function PublicationSection({
 }) {
   return (
     <section className="mb-12">
-      <h2 className="mb-6 font-serif text-2xl font-bold text-foreground">
+      <h2 className="mb-6 text-2xl font-medium text-foreground">
         {title}
       </h2>
       <ul className="space-y-4">
         {items.map((item, index) => (
           <li
             key={index}
-            className="border-l-2 border-primary/20 pl-4 text-sm leading-relaxed text-muted-foreground hover:border-primary/50 transition-colors"
+            className="border-l-2 border-white/15 pl-4 text-sm leading-relaxed text-muted-foreground hover:border-white/40 transition-colors"
           >
             {item}
           </li>
@@ -161,7 +161,7 @@ export default function JuliaNeusnerPublications() {
 
           {/* Header */}
           <header className="mb-12">
-            <h1 className="font-serif text-4xl font-bold text-foreground md:text-5xl">
+            <h1 className="text-4xl font-medium tracking-[-0.015em] text-foreground md:text-5xl">
               Julia Neusner
             </h1>
             <p className="mt-2 text-lg text-muted-foreground">
@@ -170,7 +170,7 @@ export default function JuliaNeusnerPublications() {
             <div className="mt-4 flex items-center gap-4">
               <a
                 href="mailto:julia@humsi.org"
-                className="inline-flex items-center gap-1.5 text-sm text-primary transition-colors hover:text-primary/80"
+                className="inline-flex items-center gap-1.5 text-sm text-neutral-200 underline decoration-white/30 underline-offset-4 transition-colors hover:text-white hover:decoration-white"
               >
                 <Mail className="h-4 w-4" />
                 Email
@@ -192,7 +192,7 @@ export default function JuliaNeusnerPublications() {
 
           {/* Media Section */}
           <section className="mb-12">
-            <h2 className="mb-6 font-serif text-2xl font-bold text-foreground">
+            <h2 className="mb-6 text-2xl font-medium text-foreground">
               Media Appearances
             </h2>
             <p className="mb-4 text-sm text-muted-foreground">

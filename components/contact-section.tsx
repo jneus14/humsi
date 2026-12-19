@@ -26,10 +26,10 @@ export function ContactSection({ content }: ContactSectionProps) {
     <section id="contact" className="bg-secondary py-24 md:py-32">
       <div className="mx-auto max-w-6xl px-6">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="mb-3 text-sm font-medium uppercase tracking-[0.15em] text-primary">
+          <p className="mb-3 text-sm font-medium uppercase tracking-[0.15em] text-neutral-400">
             Contact
           </p>
-          <h2 className="text-3xl font-extrabold tracking-tight text-foreground md:text-4xl text-balance">
+          <h2 className="text-3xl font-medium tracking-[-0.015em] text-foreground md:text-4xl text-balance">
             {content.title}
           </h2>
           <p className="mt-4 text-base leading-relaxed text-muted-foreground">
@@ -40,10 +40,10 @@ export function ContactSection({ content }: ContactSectionProps) {
         <div className="mt-14 flex flex-col items-center gap-8 md:flex-row md:items-stretch md:justify-center">
           <a
             href={`mailto:${content.email}`}
-            className="flex items-center gap-4 rounded-xl border border-border bg-card px-8 py-6 transition-all hover:border-primary/30 hover:shadow-sm"
+            className="flex items-center gap-4 rounded-md border border-border bg-card px-8 py-6 transition-all hover:border-white/30"
           >
-            <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10">
-              <Mail className="h-6 w-6 text-primary" />
+            <div className="flex h-12 w-12 items-center justify-center rounded-sm bg-white/5">
+              <Mail className="h-6 w-6 text-neutral-300" />
             </div>
             <div className="text-left">
               <p className="text-sm font-semibold text-card-foreground">
@@ -53,9 +53,9 @@ export function ContactSection({ content }: ContactSectionProps) {
             </div>
           </a>
 
-          <div className="flex items-center gap-4 rounded-xl border border-border bg-card px-8 py-6">
-            <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10">
-              <Mailbox className="h-6 w-6 text-primary" />
+          <div className="flex items-center gap-4 rounded-md border border-border bg-card px-8 py-6">
+            <div className="flex h-12 w-12 items-center justify-center rounded-sm bg-white/5">
+              <Mailbox className="h-6 w-6 text-neutral-300" />
             </div>
             <div className="text-left">
               <p className="text-sm font-semibold text-card-foreground">
@@ -89,7 +89,7 @@ export function ContactSection({ content }: ContactSectionProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`HUMSI on ${name}`}
-                className="flex h-12 w-12 items-center justify-center rounded-full border border-border bg-card text-primary transition-all hover:border-primary/30 hover:shadow-sm"
+                className="flex h-12 w-12 items-center justify-center rounded-full border border-border bg-card text-neutral-300 transition-all hover:border-white/30"
               >
                 <Icon className="h-5 w-5" />
               </a>
@@ -100,10 +100,10 @@ export function ContactSection({ content }: ContactSectionProps) {
             href="https://secure.givelively.org/donate/human-security-initiative"
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-6 flex items-center gap-4 rounded-xl border border-border bg-card px-8 py-6 transition-all hover:border-primary/30 hover:shadow-sm"
+            className="mt-6 flex items-center gap-4 rounded-md border border-border bg-card px-8 py-6 transition-all hover:border-white/30"
           >
-            <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10">
-              <Heart className="h-6 w-6 text-primary" />
+            <div className="flex h-12 w-12 items-center justify-center rounded-sm bg-white/5">
+              <Heart className="h-6 w-6 text-neutral-300" />
             </div>
             <div className="text-left">
               <p className="text-sm font-semibold text-card-foreground">

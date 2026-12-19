@@ -52,7 +52,7 @@ function FeaturedProject({ project }: { project: WorkProject }) {
   const image = projectImages[project.id] || { src: "/images/work-climate.jpg", alt: project.title }
 
   return (
-    <div className="mt-12 overflow-hidden rounded-2xl border border-accent/30 bg-card md:flex">
+    <div className="mt-12 overflow-hidden rounded-md border border-border bg-card md:flex">
       <div className="relative md:w-1/2">
         <img
           src={image.src}
@@ -61,10 +61,10 @@ function FeaturedProject({ project }: { project: WorkProject }) {
         />
       </div>
       <div className="p-8 md:w-1/2 md:p-10">
-        <p className="text-xs font-semibold uppercase tracking-[0.15em] text-accent">
+        <p className="text-xs font-semibold uppercase tracking-[0.15em] text-neutral-400">
           Featured Project
         </p>
-        <h3 className="mt-3 text-2xl font-extrabold tracking-tight text-card-foreground md:text-3xl">
+        <h3 className="mt-3 text-2xl font-medium tracking-[-0.015em] text-card-foreground md:text-3xl">
           {project.title}
         </h3>
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
@@ -72,19 +72,19 @@ function FeaturedProject({ project }: { project: WorkProject }) {
         </p>
         <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-foreground/80">
           <span className="flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+            <span className="h-1.5 w-1.5 rounded-full bg-neutral-500" />
             More than 7,000 incidents documented
           </span>
           <span className="flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+            <span className="h-1.5 w-1.5 rounded-full bg-neutral-500" />
             Original testimony from interviews with people deported to Mexico
           </span>
           <span className="flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+            <span className="h-1.5 w-1.5 rounded-full bg-neutral-500" />
             Updated daily in English and Spanish
           </span>
           <span className="flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+            <span className="h-1.5 w-1.5 rounded-full bg-neutral-500" />
             Searchable by incident type, person affected, and location
           </span>
         </div>
@@ -93,10 +93,10 @@ function FeaturedProject({ project }: { project: WorkProject }) {
             href={project.externalLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-8 inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-6 py-3.5 text-base font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
+            className="mt-8 inline-flex items-center justify-center gap-2 rounded-sm bg-neutral-100 px-5 py-2.5 text-sm font-semibold text-black transition-colors hover:bg-neutral-300"
           >
             Explore the Database
-            <ExternalLink className="h-5 w-5" />
+            <ExternalLink className="h-4 w-4" />
           </a>
         )}
       </div>
@@ -109,7 +109,7 @@ function ProjectCard({ project }: { project: WorkProject }) {
   const image = projectImages[project.id] || { src: "/images/work-climate.jpg", alt: project.title }
 
   return (
-    <div className="group overflow-hidden rounded-xl border border-border bg-card">
+    <div className="group overflow-hidden rounded-md border border-border bg-card">
       <div className="aspect-[16/9] overflow-hidden">
         <img
           src={image.src}
@@ -118,7 +118,7 @@ function ProjectCard({ project }: { project: WorkProject }) {
         />
       </div>
       <div className="p-6 md:p-8">
-        <h3 className="text-xl font-bold tracking-tight text-card-foreground md:text-2xl">
+        <h3 className="text-xl font-medium tracking-[-0.01em] text-card-foreground md:text-2xl">
           {project.title}
         </h3>
         
@@ -144,17 +144,17 @@ function ProjectCard({ project }: { project: WorkProject }) {
             href={project.externalLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-6 inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-6 py-3.5 text-base font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
+            className="mt-6 inline-flex items-center justify-center gap-2 rounded-sm bg-neutral-100 px-5 py-2.5 text-sm font-semibold text-black transition-colors hover:bg-neutral-300"
           >
             View Project
-            <ExternalLink className="h-5 w-5" />
+            <ExternalLink className="h-4 w-4" />
           </a>
         )}
 
         {/* Publications - Always visible and prominent */}
         {project.publications.length > 0 && (
-          <div className="mt-5 rounded-lg bg-primary/5 p-4">
-            <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-primary">
+          <div className="mt-5 rounded-sm border-l-2 border-white/15 bg-white/[0.03] p-4">
+            <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-neutral-400">
               Publications
             </p>
             <ul className="space-y-2">
@@ -164,7 +164,7 @@ function ProjectCard({ project }: { project: WorkProject }) {
                     href={pub.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`inline-flex items-center gap-1.5 text-sm transition-colors hover:text-primary ${
+                    className={`inline-flex items-center gap-1.5 text-sm transition-colors hover:text-white ${
                       pub.featured ? "font-semibold text-foreground" : "text-muted-foreground underline-offset-4 hover:underline"
                     }`}
                   >
@@ -182,7 +182,7 @@ function ProjectCard({ project }: { project: WorkProject }) {
           <>
             <button
               onClick={() => setExpanded(!expanded)}
-              className="mt-4 flex w-full items-center justify-between border-t border-border pt-4 text-sm font-medium text-foreground transition-colors hover:text-primary"
+              className="mt-4 flex w-full items-center justify-between border-t border-border pt-4 text-sm font-medium text-foreground transition-colors hover:text-neutral-300"
               aria-expanded={expanded}
             >
               <span>{expanded ? "Show less" : "More details"}</span>
@@ -198,7 +198,7 @@ function ProjectCard({ project }: { project: WorkProject }) {
                 <ul className="space-y-2 text-sm leading-relaxed text-muted-foreground">
                   {project.details.map((detail, i) => (
                     <li key={i} className="flex gap-2">
-                      <span className="text-primary">•</span>
+                      <span className="text-neutral-500">•</span>
                       {detail}
                     </li>
                   ))}
@@ -223,7 +223,7 @@ export function WorkSection({ content }: WorkSectionProps) {
   return (
     <section id="work" className="bg-secondary py-24 md:py-32">
       <div className="mx-auto max-w-6xl px-6">
-        <h2 className="text-4xl font-extrabold tracking-tight text-foreground md:text-5xl lg:text-6xl text-balance">
+        <h2 className="text-4xl font-medium tracking-[-0.015em] text-foreground md:text-5xl lg:text-6xl text-balance">
           Our Work
         </h2>
 

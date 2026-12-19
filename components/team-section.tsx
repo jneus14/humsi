@@ -20,7 +20,7 @@ function TeamCard({ member }: { member: TeamMember }) {
     <div className="group relative">
       <button
         onClick={() => setShowBio(true)}
-        className="w-full overflow-hidden rounded-xl border border-border bg-card transition-all hover:border-primary/30 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2"
+        className="w-full overflow-hidden rounded-md border border-border bg-card transition-all hover:border-white/30 focus:outline-none focus:ring-2 focus:ring-neutral-300 focus:ring-offset-2 focus:ring-offset-background"
         aria-label={`View bio for ${member.name}`}
       >
         <div className="aspect-[3/4] relative">
@@ -32,8 +32,8 @@ function TeamCard({ member }: { member: TeamMember }) {
               className={`object-cover grayscale ${member.photoPosition || "object-center"}`}
             />
           ) : (
-            <div className="flex h-full w-full items-center justify-center bg-primary/10">
-              <span className="text-4xl font-bold text-primary">
+            <div className="flex h-full w-full items-center justify-center bg-white/5">
+              <span className="masthead-font text-4xl font-medium text-neutral-400">
                 {member.initials}
               </span>
             </div>
@@ -42,7 +42,7 @@ function TeamCard({ member }: { member: TeamMember }) {
           <div className="absolute bottom-0 left-0 right-0 p-4 text-left">
             {/* Smaller on phones, where a card is narrow and a long job
                 title would otherwise climb over the face. */}
-            <h3 className="text-base leading-tight font-semibold text-primary-foreground sm:text-lg">
+            <h3 className="text-base leading-tight font-medium text-primary-foreground sm:text-lg">
               {member.name}
             </h3>
             <p className="mt-0.5 text-xs leading-snug text-primary-foreground/80 sm:text-sm">{subtitle}</p>
@@ -57,7 +57,7 @@ function TeamCard({ member }: { member: TeamMember }) {
           onClick={() => setShowBio(false)}
         >
           <div
-            className="relative max-w-lg w-full rounded-xl border border-border bg-popover p-6 shadow-xl animate-in fade-in-0 zoom-in-95 duration-200"
+            className="relative max-w-lg w-full rounded-md border border-border bg-popover p-6 shadow-xl animate-in fade-in-0 zoom-in-95 duration-200"
             onClick={(e) => e.stopPropagation()}
           >
             <button
@@ -79,8 +79,8 @@ function TeamCard({ member }: { member: TeamMember }) {
                   />
                 </div>
               ) : (
-                <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-full bg-primary/10">
-                  <span className="text-2xl font-bold text-primary">
+                <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-full bg-white/5">
+                  <span className="masthead-font text-2xl font-medium text-neutral-400">
                     {member.initials}
                   </span>
                 </div>
@@ -102,7 +102,7 @@ function TeamCard({ member }: { member: TeamMember }) {
                 {member.email && (
                   <a
                     href={`mailto:${member.email}`}
-                    className="inline-flex items-center gap-1.5 text-sm font-medium text-primary transition-colors hover:text-primary/80"
+                    className="inline-flex items-center gap-1.5 text-sm font-medium text-neutral-200 underline decoration-white/30 underline-offset-4 transition-colors hover:text-white hover:decoration-white"
                   >
                     <Mail className="h-4 w-4" />
                     {member.email}
@@ -113,7 +113,7 @@ function TeamCard({ member }: { member: TeamMember }) {
                     href={member.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-sm font-medium text-primary transition-colors hover:text-primary/80"
+                    className="inline-flex items-center gap-1.5 text-sm font-medium text-neutral-200 underline decoration-white/30 underline-offset-4 transition-colors hover:text-white hover:decoration-white"
                   >
                     <Globe className="h-4 w-4" />
                     {member.link.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}
@@ -122,7 +122,7 @@ function TeamCard({ member }: { member: TeamMember }) {
                 {member.publicationsLink && (
                   <Link
                     href={member.publicationsLink}
-                    className="inline-flex items-center gap-1.5 text-sm font-medium text-primary transition-colors hover:text-primary/80"
+                    className="inline-flex items-center gap-1.5 text-sm font-medium text-neutral-200 underline decoration-white/30 underline-offset-4 transition-colors hover:text-white hover:decoration-white"
                   >
                     <FileText className="h-4 w-4" />
                     Publications
@@ -151,10 +151,10 @@ export function TeamSection({ content }: TeamSectionProps) {
     <section id="team" className="py-24 md:py-32">
       <div className="mx-auto max-w-6xl px-6">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="mb-3 text-sm font-medium uppercase tracking-[0.15em] text-primary">
+          <p className="mb-3 text-sm font-medium uppercase tracking-[0.15em] text-neutral-400">
             {content.title}
           </p>
-          <h2 className="text-3xl font-extrabold tracking-tight text-foreground md:text-4xl text-balance">
+          <h2 className="text-3xl font-medium tracking-[-0.015em] text-foreground md:text-4xl text-balance">
             {content.subtitle}
           </h2>
         </div>
@@ -183,7 +183,7 @@ export function TeamSection({ content }: TeamSectionProps) {
               <ul className="mt-10 space-y-5 text-center">
                 {listedBoardMembers.map((member) => (
                   <li key={member.name}>
-                    <p className="text-lg font-semibold text-foreground">
+                    <p className="masthead-font text-lg font-medium text-foreground">
                       {member.name}
                     </p>
                     {member.title && (

@@ -1,9 +1,18 @@
 import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
+import { Inter, Newsreader } from 'next/font/google'
 import Script from 'next/script'
 import './globals.css'
 
 const inter = Inter({ subsets: ["latin"] });
+
+// hiproject.org's masthead serif (Dec 2026), for headings here too.
+// Self-hosted by next/font at build time; visitors fetch nothing from Google.
+const newsreader = Newsreader({
+  subsets: ["latin"],
+  axes: ["opsz"],
+  display: "swap",
+  variable: "--font-newsreader",
+});
 
 // Visitor counts go to HUMSI's own Umami (the one hiproject.org uses, on
 // Railway). Neither value is a secret: both are in every page a visitor
@@ -40,7 +49,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="en" className={`scroll-smooth ${newsreader.variable}`}>
       <body className={`${inter.className} font-sans antialiased`}>
         {children}
         {umamiUrl && umamiWebsiteId && (
